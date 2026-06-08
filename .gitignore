@@ -1,0 +1,9 @@
+# Ignored files as per assignment requirements
+screenshots/
+network_report.txt
+
+# Common temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
